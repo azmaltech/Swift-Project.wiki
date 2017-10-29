@@ -72,6 +72,7 @@ class ViewController: UIViewController {
     }()
     
     let descriptionTextView: UITextView = {
+
         let textView = UITextView()
         
 //        let attributedText = NSMutableAttributedString(string: "Join us today in our fun and games!", attributes: [NSAttributedStringKey.font: UIFont.boldSystemFont(ofSize: 18)])
@@ -90,6 +91,7 @@ class ViewController: UIViewController {
     }()
     
     override func viewDidLoad() {
+
         super.viewDidLoad()
         
         // here's our entry point into our app
@@ -100,6 +102,7 @@ class ViewController: UIViewController {
     }
     
     private func setupLayout() {
+
         let topImageContainerView = UIView()
         //        topImageContainerView.backgroundColor = .blue
         view.addSubview(topImageContainerView)
@@ -139,6 +142,7 @@ class ViewController: UIViewController {
 
 
 extension UIColor {
+
     static var mainPink = UIColor(red: 232/255, green: 68/255, blue: 133/255, alpha: 1)
 }
 
@@ -158,6 +162,7 @@ class ViewController: UIViewController {
     }()
     
     let descriptionTextView: UITextView = {
+
         let textView = UITextView()
         
 //        let attributedText = NSMutableAttributedString(string: "Join us today in our fun and games!", attributes: [NSAttributedStringKey.font: UIFont.boldSystemFont(ofSize: 18)])
@@ -177,6 +182,7 @@ class ViewController: UIViewController {
     
     // make sure you apply the correct encapsulation principles in your classes
     private let previousButton: UIButton = {
+
         let button = UIButton(type: .system)
         button.setTitle("PREV", for: .normal)
         button.translatesAutoresizingMaskIntoConstraints = false
@@ -186,6 +192,7 @@ class ViewController: UIViewController {
     }()
     
     private let nextButton: UIButton = {
+
         let button = UIButton(type: .system)
         button.setTitle("NEXT", for: .normal)
         button.translatesAutoresizingMaskIntoConstraints = false
@@ -195,6 +202,7 @@ class ViewController: UIViewController {
     }()
     
     private let pageControl: UIPageControl = {
+
         let pc = UIPageControl()
         pc.currentPage = 0
         pc.numberOfPages = 4
@@ -205,6 +213,7 @@ class ViewController: UIViewController {
     }()
     
     override func viewDidLoad() {
+
         super.viewDidLoad()
         
         // here's our entry point into our app
@@ -217,6 +226,7 @@ class ViewController: UIViewController {
     }
     
     fileprivate func setupBottomControls() {
+
         //        view.addSubview(previousButton)
         //        previousButton.frame = CGRect(x: 0, y: 0, width: 200, height: 50)
         
@@ -246,6 +256,7 @@ class ViewController: UIViewController {
     }
     
     private func setupLayout() {
+
         let topImageContainerView = UIView()
         //        topImageContainerView.backgroundColor = .blue
         view.addSubview(topImageContainerView)
