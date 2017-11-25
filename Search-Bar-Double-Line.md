@@ -56,6 +56,9 @@ class ViewController: UIViewController, UITableViewDelegate, UITableViewDataSour
         if searchController.searchBar.text! == "" {
             filteredCakes = cakes
         } else {
+
+// two dimension array filtering
+//  self.myArray2 = [myArray.flatMap({ $0 }).filter { ($0.product_name?.lowercased().contains(searchController.searchBar.text!.lowercased()))! }]
         // Filter the results
             filteredCakes = cakes.filter { $0.name.lowercased().contains(searchController.searchBar.text!.lowercased()) }
         }
