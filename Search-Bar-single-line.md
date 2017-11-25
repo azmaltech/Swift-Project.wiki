@@ -41,7 +41,8 @@ class SearchTableViewController: UITableViewController, UISearchResultsUpdating 
         return cell
     }
     // two dimension array filtering
-//  self.myArray2 = [myArray.flatMap({ $0 }).filter { ($0.product_name?.lowercased().contains(searchController.searchBar.text!.lowercased()))! }]
+//  self.myArray2 = [myArray.flatMap({ $0 }).filter { 
+($0.product_name?.lowercased().contains(searchController.searchBar.text!.lowercased()))! }]
 
     func updateSearchResults(for searchController: UISearchController) {
 
