@@ -1,10 +1,3 @@
-//
-//  ViewController.swift
-//  localization
-//
-//  Created by Vikki on 26/04/17.
-//  Copyright © 2017 First. All rights reserved.
-//
 
 
 // First step : Add the languages.
