@@ -13,6 +13,7 @@ class SearchTableViewController: UITableViewController, UISearchResultsUpdating 
         searchController.searchResultsUpdater = self
         searchController.hidesNavigationBarDuringPresentation = false
         searchController.dimsBackgroundDuringPresentation = false
+        //searchController.searchBar.returnKeyType = UIReturnKeyType.done
         tableView.tableHeaderView = searchController.searchBar
         
         super.viewDidLoad()
