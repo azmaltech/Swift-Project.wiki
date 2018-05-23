@@ -46,6 +46,7 @@ class ViewController: UIViewController, UITableViewDelegate, UITableViewDataSour
         searchController.searchResultsUpdater = self
         searchController.dimsBackgroundDuringPresentation = false
         definesPresentationContext = true
+        //searchController.searchBar.returnKeyType = UIReturnKeyType.done
         tableView.tableHeaderView = searchController.searchBar
         
         self.tableView.register(UITableViewCell.self, forCellReuseIdentifier: "cell")
