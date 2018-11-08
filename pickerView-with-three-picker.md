@@ -7,6 +7,7 @@
     private var pickerGeneral1 = ["Length", "Volume", "Mass"]
 
 // Maintaining the other arrays as single array of arrays for efficient loading 
+
        private var subContentArray = [["Millimeter", "Centimeter", "Meter", "Kilometer", "Foot", "Yard", "Mile"],
     ["Milliliter", "Centiliter", "Liter", "Gallon", "Quart", "Pint", "Fluid ounce"],
     ["Milligram", "Centigram", "Gram", "Kilogram", "Stone", "Pound", "Ounce"]]
@@ -16,9 +17,11 @@
     var picker_2 = UIPickerView()
 
 // To keep track of user's current selection from the main content array
+
 private var _currentSelection: Int = 0
 
 // whenever current selection is modified, we need to reload other pickers as their content depends upon the current selection index only.
+
         var currentSelection: Int {
     get {
         return _currentSelection
