@@ -1,25 +1,25 @@
     class ViewController: UIViewController, UIPickerViewDelegate, UIPickerViewDataSource {
 
-@IBOutlet weak var textField_0: UITextField!
-@IBOutlet weak var textField_1: UITextField!
-@IBOutlet weak var textField_2: UITextField!
+    @IBOutlet weak var textField_0: UITextField!
+    @IBOutlet weak var textField_1: UITextField!
+    @IBOutlet weak var textField_2: UITextField!
 
-private var pickerGeneral1 = ["Length", "Volume", "Mass"]
+    private var pickerGeneral1 = ["Length", "Volume", "Mass"]
 
 // Maintaining the other arrays as single array of arrays for efficient loading 
-private var subContentArray = [["Millimeter", "Centimeter", "Meter", "Kilometer", "Foot", "Yard", "Mile"],
+    private var subContentArray = [["Millimeter", "Centimeter", "Meter", "Kilometer", "Foot", "Yard", "Mile"],
     ["Milliliter", "Centiliter", "Liter", "Gallon", "Quart", "Pint", "Fluid ounce"],
     ["Milligram", "Centigram", "Gram", "Kilogram", "Stone", "Pound", "Ounce"]]
 
-var picker_0 = UIPickerView()
-var picker_1 = UIPickerView()
-var picker_2 = UIPickerView()
+    var picker_0 = UIPickerView()
+    var picker_1 = UIPickerView()
+    var picker_2 = UIPickerView()
 
 // To keep track of user's current selection from the main content array
 private var _currentSelection: Int = 0
 
 // whenever current selection is modified, we need to reload other pickers as their content depends upon the current selection index only.
-var currentSelection: Int {
+    var currentSelection: Int {
     get {
         return _currentSelection
     }
@@ -32,9 +32,9 @@ var currentSelection: Int {
         textField_1.text = subContentArray[_currentSelection][0]
         textField_2.text = subContentArray[_currentSelection][0]
     }
-}
+    }
 
-override func viewDidLoad() {
+    override func viewDidLoad() {
     super.viewDidLoad()
 
     currentSelection = 0;
@@ -54,29 +54,29 @@ override func viewDidLoad() {
     textField_0.inputView = picker_0
     textField_1.inputView = picker_1
     textField_2.inputView = picker_2
-}
+    }
 
-func numberOfComponentsInPickerView(pickerView: UIPickerView) -> Int {
+    func numberOfComponentsInPickerView(pickerView: UIPickerView) -> Int {
     return 1
-}
+    }
 
-func pickerView(pickerView: UIPickerView, numberOfRowsInComponent component: Int) -> Int {
+    func pickerView(pickerView: UIPickerView, numberOfRowsInComponent component: Int) -> Int {
     if pickerView.tag == 0 {
         return pickerGeneral1.count
     } else {
         return subContentArray[currentSelection].count
     }
-}
+    }
 
-func pickerView(pickerView: UIPickerView, titleForRow row: Int, forComponent component: Int) -> String? {
+    func pickerView(pickerView: UIPickerView, titleForRow row: Int, forComponent component: Int) -> String? {
     if pickerView.tag == 0 {
         return pickerGeneral1[row]
     } else {
         return subContentArray[currentSelection][row]
     }
-}
+    }
 
-func pickerView(pickerView: UIPickerView, didSelectRow row: Int, inComponent component: Int) {
+    func pickerView(pickerView: UIPickerView, didSelectRow row: Int, inComponent component: Int) {
     if pickerView.tag == 0 {
         currentSelection = row
 
@@ -89,5 +89,5 @@ func pickerView(pickerView: UIPickerView, didSelectRow row: Int, inComponent com
         textField_2.text = subContentArray[currentSelection][row]
         textField_2.resignFirstResponder()
     }
-}
-}
+    }
+    }
