@@ -4,7 +4,7 @@
     @IBOutlet weak var textField_1: UITextField!
     @IBOutlet weak var textField_2: UITextField!
 
-    private var pickerGeneral1 = ["Length", "Volume", "Mass"]
+       private var pickerGeneral1 = ["Length", "Volume", "Mass"]
 
 // Maintaining the other arrays as single array of arrays for efficient loading 
 
