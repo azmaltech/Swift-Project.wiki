@@ -1,6 +1,6 @@
- @IBOutlet weak var labelMessage: UILabel!
+               @IBOutlet weak var labelMessage: UILabel!
 
-  func showInputDialog() {
+            func showInputDialog() {
         //Creating UIAlertController and
         //Setting title and message for the alert dialog
         let alertController = UIAlertController(title: "Enter details?", message: "Enter your name and email", preferredStyle: .alert)
